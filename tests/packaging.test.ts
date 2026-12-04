@@ -18,7 +18,7 @@ describe("packaging", () => {
     };
     expect(server.name).toBe("io.github.LAHutchins91/milestone");
     expect(server.version).toBe(MILESTONE_VERSION);
-    expect(server.websiteUrl).toBe("https://milestone.ouroborosapps.com");
+    expect(server.websiteUrl).toBe("https://ouroborosapps.com/docs/milestone");
     expect(server.remotes).toEqual([{ type: "streamable-http", url: "https://milestone.ouroborosapps.com/mcp" }]);
     expect(server.icons).toEqual([
       {
