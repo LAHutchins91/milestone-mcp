@@ -18,11 +18,11 @@ describe("packaging", () => {
     };
     expect(server.name).toBe("io.github.LAHutchins91/milestone");
     expect(server.version).toBe(MILESTONE_VERSION);
-    expect(server.websiteUrl).toBe("https://milestone-continuity2.vercel.app");
-    expect(server.remotes).toEqual([{ type: "streamable-http", url: "https://milestone-continuity2.vercel.app/mcp" }]);
+    expect(server.websiteUrl).toBe("https://milestone.ouroborosapps.com");
+    expect(server.remotes).toEqual([{ type: "streamable-http", url: "https://milestone.ouroborosapps.com/mcp" }]);
     expect(server.icons).toEqual([
       {
-        src: "https://milestone-continuity2.vercel.app/logo.jpg",
+        src: "https://milestone.ouroborosapps.com/logo.jpg",
         mimeType: "image/jpeg",
       },
     ]);
